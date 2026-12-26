@@ -20,7 +20,7 @@
 
 Capturar tráfico de red real desde mi computadora con **Wireshark** y analizar protocolos fundamentales (**DNS**, **HTTP** y **TLS**) junto con las direcciones IP contactadas, para ganar práctica leyendo paquetes como en un análisis inicial de SOC Nivel 1.
 
-> **Nota de privacidad:** el archivo `.pcapng` original se mantuvo en local (excluido con `.gitignore`) y las direcciones MAC locales se ocultan en las capturas para no exponer datos de mi red.
+> **Nota de privacidad:** el archivo `.pcapng` original se mantuvo en local y no se subió al repositorio, y las direcciones MAC locales se ocultan en las capturas para no exponer datos de mi red.
 
 ---
 
@@ -123,7 +123,7 @@ Este laboratorio me permitió ver en la práctica cómo se relacionan las capas 
 
 Capture real network traffic from my own computer using **Wireshark** and analyze core protocols (**DNS**, **HTTP**, and **TLS**) along with contacted IP addresses, building hands-on packet analysis skills for an entry-level **SOC Analyst (L1)** role.
 
-> **Privacy note:** the original `.pcapng` file is kept locally (excluded via `.gitignore`) and local MAC addresses are redacted in screenshots to avoid exposing personal network details.
+> **Privacy note:** the original `.pcapng` file is kept locally and not uploaded to this repository, and local MAC addresses are redacted in screenshots to avoid exposing personal network details.
 
 ---
 
