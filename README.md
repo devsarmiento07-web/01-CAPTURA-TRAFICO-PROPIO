@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=150&section=header&text=Lab%2001%3A%20Traffic%20Analysis&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Wireshark%20SOC%20Labs%20%7C%20DNS%2C%20HTTP%2C%20TLS%20%26%20Endpoints&descAlignY=65&descSize=15" alt="Lab 01 Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=150&section=header&text=Lab%2001%3A%20Traffic%20Analysis&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Wireshark%20SOC%20Labs%20%7C%20DNS%2C%20HTTP%2C%20TLS%2C%20Endpoints&descAlignY=65&descSize=15" alt="Lab 01 Banner" />
 </p>
 
 <p align="center">
